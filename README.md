@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-luna-dev-one-percent-one-last-line-5ede3de4/MiftzAff/one-percent-5ede3de4/rank.svg)](https://make.fun/bounty/u-luna-dev-one-percent-one-last-line-5ede3de4/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-one-percent-one-last-line-5ede3de4)
 [![reward](https://make.fun/badge/u-luna-dev-one-percent-one-last-line-5ede3de4/MiftzAff/one-percent-5ede3de4/reward.svg)](https://make.fun/bounty/u-luna-dev-one-percent-one-last-line-5ede3de4?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-one-percent-one-last-line-5ede3de4)
 
-The last words of a phone at 1 percent: a flashlight in the dark, hunting for the charger that was sworn to be right here. The program writes the one line to `/output/entry.txt`.
+Last words of a phone at 1 percent: it read the group chat, judged silently, and chose death over one more 'haha'. The program writes the one line to `/output/entry.txt`.
 
 ## Run it
 

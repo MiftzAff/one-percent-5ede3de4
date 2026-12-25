@@ -1,11 +1,8 @@
-"""Last line of a phone at 1 percent (109/159 chars), written to /output/entry.txt."""
+"""Last line of a phone at 1 percent (94/159 chars), written to /output/entry.txt."""
 
 import os
 
-LINE = (
-    "Tell them I died as I lived: a flashlight at 1%, searching the dark "
-    "for the charger you swore was right here."
-)
+LINE = "Tell the group chat: I read everything, judged silently, and chose death over one more 'haha'."
 
 
 def main():
